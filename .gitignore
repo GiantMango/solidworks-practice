@@ -1,0 +1,10 @@
+# SolidWorks 原檔
+*.[sS][lL][dD][pP][rR][tT]
+*.[sS][lL][dD][dD][rR][wW]
+*.[sS][lL][dD][aA][sS][mM]
+
+# Office / SolidWorks 暫存檔
+~$*
+# Keep downloaded practice prompts local.
+PracticeProblems_*.pdf
+!/PracticeProblems-Level4-filtered/PracticeProblems_4_26_ANSWER.pdf
